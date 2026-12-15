@@ -1,4 +1,4 @@
-# bill.js
+```# bill.js
 PS F:\10x-js> node bill.js
 87
 3
@@ -6,4 +6,4 @@ PS F:\10x-js> node bill.js
 მეგობრების რაოდენობა ლუწია true
 საკმარისი თანხაა და ანგარიში მეტია ნულზე true
 NaN
-PS F:\10x-js> 
+```
